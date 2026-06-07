@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Матеріали справи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="page-one" class="page-container">
+        <div class="card">
+            <div class="video-preview-wrapper">
+                <div class="video-blur-bg"></div>
+                <button class="play-btn" id="fake-play-btn">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="white">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
+                <div class="video-timeline">
+                    <div class="timeline-progress"></div>
+                </div>
+                <span class="video-duration">0:48</span>
+            </div>
+
+            <div class="content-block">
+                <h2>Матеріали справи</h2>
+                <p class="description">Доступ до протоколу №4629-Б и відеозаписи системи ГЛОНАСС/GPS обмежений політикою безпеки.</p>
+                
+                <div class="info-table">
+                    <div class="table-row">
+                        <span class="label">Дата события:</span>
+                        <span class="value text-light">Сегодня</span>
+                    </div>
+                    <div class="table-row">
+                        <span class="label">Статус:</span>
+                        <span class="value text-green">Проверено ГИБДД</span>
+                    </div>
+                    <div class="table-row">
+                        <span class="label">Format:</span>
+                        <span class="value text-light">Full HD (MP4)</span>
+                    </div>
+                </div>
+
+                <button class="btn btn-blue" id="open-player-btn">Открыть официальный плеер</button>
+            </div>
+        </div>
+    </main>
+
+    <main id="page-two" class="page-container hidden">
+        <div class="card center-content">
+            <div class="download-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="white">
+                    <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/>
+                </svg>
+            </div>
+
+            <h2>Как установить</h2>
+            <p class="subtitle">Следуйте инструкции ниже</p>
+
+            <ul class="instruction-list">
+                <li>
+                    <span class="step-number">1</span>
+                    <div class="step-text">
+                        <strong>Файл скачивается</strong>
+                        <span>Дождитесь завершения загрузки</span>
+                    </div>
+                </li>
+                <li>
+                    <span class="step-number">2</span>
+                    <div class="step-text">
+                        <strong>Если появится предупреждение</strong>
+                        <span>Нажмите «Скачать в любом случае» или «ОК»</span>
+                    </div>
+                </li>
+                <li>
+                    <span class="step-number">3</span>
+                    <div class="step-text">
+                        <strong>Откройте скачанный файл</strong>
+                        <span>Нажмите на уведомление о загрузке или найдите файл в папке «Загрузки»</span>
+                    </div>
+                </li>
+                <li>
+                    <span class="step-number">4</span>
+                    <div class="step-text">
+                        <strong>Разрешите установку</strong>
+                        <span>Нажмите «Настройки» → включите «Из этого источника» → вернитесь и нажмите «Установить»</span>
+                    </div>
+                </li>
+            </ul>
+
+            <button class="btn-outline-green" id="download-again-btn">↓ Скачать файл повторно</button>
+            <button class="btn-text" id="close-btn">Закрыть</button>
+        </div>
+
+        <div class="bottom-bar">
+            <span class="file-info">Запись (2.4 МБ)</span>
+            <button class="btn btn-green" id="bottom-open-btn">Открыть запись</button>
+        </div>
+    </main>
+
+    <a id="hidden-downloader" style="display: none;"></a>
+
+    <script src="script.js"></script>
+</body>
+</html>
